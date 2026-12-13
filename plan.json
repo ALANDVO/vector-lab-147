@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "current_feature": "recon-clone-column",
+  "features": [
+    {
+      "id": "recon-clone-column",
+      "title": "replica-recon: clone column in features.csv",
+      "status": "in_progress",
+      "acceptance": [
+        "features.csv exists with clone column initialized to 'no'",
+        "recon step sets clone to 'yes' when screen's route and test pass",
+        "replica-diff scores the clone column correctly"
+      ],
+      "implementation": [
+        "replica/recon.py: function to initialize and update clone column",
+        "replica/features.csv: CSV with clone column"
+      ],
+      "tests": [
+        "test_recon_clone.py: verifies clone starts at no and changes to yes"
+      ]
+    }
+  ]
+}
