@@ -5,12 +5,16 @@
     {
       "id": "continue-implementation",
       "title": "Continue implementation and resolve known failures",
-      "status": "in_progress",
+      "status": "done",
       "acceptance": [
         "Run checks, fix failures, and implement the next planned feature"
       ],
-      "implementation": [],
-      "tests": []
+      "implementation": [
+        "replica/recon.py - clone-column logic for features.csv"
+      ],
+      "tests": [
+        "test_recon_clone.py - 4 tests all pass"
+      ]
     }
   ]
 }
