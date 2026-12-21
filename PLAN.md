@@ -10,10 +10,14 @@ continue-implementation
 
 ### continue-implementation — Continue implementation and resolve known failures
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - Run checks, fix failures, and implement the next planned feature
+
+Implementation: `replica/recon.py - clone-column logic for features.csv`
+
+Tests: `test_recon_clone.py - 4 tests all pass`
 
 ---
 
