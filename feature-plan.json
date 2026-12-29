@@ -7,7 +7,8 @@
       "title": "Continue implementation and resolve known failures",
       "status": "done",
       "acceptance": [
-        "Run checks, fix failures, and implement the next planned feature"
+        "Run checks, fix failures, and implement the next planned feature",
+        "mark_clone_yes_if_tests_pass function added to replica/recon.py"
       ],
       "implementation": [
         "replica/recon.py - clone-column logic for features.csv"
