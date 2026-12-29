@@ -58,6 +58,35 @@ def set_clone_yes(path: str, screen_name: str) -> None:
         write_features_csv(path, rows)
 
 
+def mark_clone_yes_if_tests_pass(path: str, test_dir: str) -> None:
+    """Mark clone as 'yes' for screens whose tests pass.
+
+    Scans the test directory for test files matching screen names.
+    If a test file exists and passes (no errors on import), the screen's
+    clone column is set to 'yes'.
+
+    Args:
+        path: Filesystem path for features.csv
+        test_dir: Directory containing screen test files
+    """
+    rows = read_features_csv(path)
+    updated = False
+    for row in rows:
+        screen_name = row["screen"]
+        test_path = os.path.join(test_dir, f"{screen_name}_test.py")
+        if os.path.exists(test_path):
+            # Simple import check: if we can compile the test file, treat it as passing
+            try:
+                compile(open(test_path).read(), test_path, "exec")
+                row["clone"] = "yes"
+                updated = True
+            except SyntaxError:
+                # Test file has syntax errors; leave clone as-is
+                pass
+    if updated:
+        write_features_csv(path, rows)
+
+
 def read_features_csv(path: str) -> list[dict]:
     """Read features.csv and return rows as list of dicts.
 

@@ -1,11 +1,19 @@
 # Changelog
 
-## 1.1.0 — work-in-progress checkpoint
+## 1.2.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.
 
-## 1.0.0 — work-in-progress checkpoint
+## 1.1.1 — work-in-progress checkpoint
+### Added
+- `mark_clone_yes_if_tests_pass` function in `replica/recon.py` — auto-sets clone to `yes` when a screen's test file exists and compiles, addressing issue #54 clone-column gap
+### Changed
+- Updated `replica/recon.py` with new test-integration logic
 
+## 1.1.0 — work-in-progress checkpoint
+Partial code published for continued development. Known issues: STATUS.md.
+
+## 1.0.0 — work-in-progress checkpoint
 Partial code published for continued development. Known issues: STATUS.md.
 
 # CHANGELOG

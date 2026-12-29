@@ -14,6 +14,7 @@ Status: done
 
 Acceptance:
 - Run checks, fix failures, and implement the next planned feature
+- mark_clone_yes_if_tests_pass function added to replica/recon.py
 
 Implementation: `replica/recon.py - clone-column logic for features.csv`
 
